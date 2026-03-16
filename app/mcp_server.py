@@ -5,7 +5,6 @@ from datetime import datetime
 import time
 import collections
 import uuid
-import os
 
 from factory import CreateCommand
 mcp = FastMCP("Caldera API MCP Server")
@@ -46,8 +45,8 @@ class CalderaRequest:
 
 
 caldera_request = CalderaRequest(
-    url=os.environ.get("CALDERA_URL", "http://localhost:8888/api/v2/"),
-    api_key=os.environ.get("CALDERA_API_KEY", "ADMIN123"),
+    url="http://localhost:8888/api/v2/",
+    api_key="ADMIN123",
 )
 
 
